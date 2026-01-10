@@ -13,6 +13,8 @@
   -  备份导出用户微博为pdf
 - [诗云-起个好名字](https://name-generator.yaozeyuan.online/)
   -  基于大数据的起名辅助工具(15w现代人名, 23w私募基金+公司名, 1w古代人名+字号)
+- [mindhack.cn-思维改变生活-镜像](https://mindhacks-mirror.yaozeyuan.online/)
+  -  为刘未鹏老师的mindhack/暗时间博客制作的镜像，文章右下角有按钮可以返回首页 
 - [扑克牌新手如何在斗地主全国锦标赛中夺冠](https://ppt-share-how-to-win-poke-in-a-stock.yaozeyuan.online/)
   -  我对投资理财的一些理解
 
