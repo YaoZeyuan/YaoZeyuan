@@ -18,6 +18,4 @@
 - [扑克牌新手如何在斗地主全国锦标赛中夺冠](https://ppt-share-how-to-win-poke-in-a-stock.yaozeyuan.online/)
   -  我对投资理财的一些理解
 
-[![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=yaozeyuan&theme=dracula&hide=commits)](https://github.com/anuraghazra/github-readme-stats)
 
-<img src="https://visitor-badge.glitch.me/badge?page_id=yaozeyuan" />
